@@ -164,9 +164,9 @@ public class PracticalActivity extends Activity implements SensorEventListener {
     }
 
     private void lifecycle() {
-        addText("Lifecycle callbacks are also written to Logcat using tag PracticalLifecycle.");
-        addText("Open Logcat and filter by PracticalLifecycle. Rotate the device or navigate away and return to observe callbacks.");
-        output.setText("onCreate() called");
+        addText("Open a dedicated Activity to observe real lifecycle callbacks on screen and in Logcat.");
+        Button open=button("Open lifecycle demonstration"); add(open);
+        open.setOnClickListener(v -> startActivity(new Intent(this, Practical3LifecycleActivity.class)));
     }
 
     private void explicitIntent() {
