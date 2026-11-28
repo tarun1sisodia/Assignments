@@ -4,13 +4,14 @@ import android.content.Context;
 import android.graphics.Canvas;
 import android.graphics.Color;
 import android.graphics.Paint;
+import android.util.AttributeSet;
 import android.view.View;
 
 public class DrawingView extends View {
     private final Paint paint = new Paint(Paint.ANTI_ALIAS_FLAG);
 
-    public DrawingView(Context context) {
-        super(context);
+    public DrawingView(Context context, AttributeSet attributes) {
+        super(context, attributes);
     }
 
     @Override

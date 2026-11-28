@@ -1,26 +1,31 @@
 # Android Practical Lab
 
-A single native Android application containing 14 beginner-friendly Android practicals, implemented with **Java and XML**.
+A single Android app with 14 practical demonstrations. The screens are XML layouts and the behaviour is Java. The project uses Android SDK APIs without third-party Android libraries.
 
-## Requirements
+## Open in Android Studio
 
-- Android Studio (current stable)
-- Android SDK Platform 35 (or the compile SDK selected by Android Studio)
-- JDK 17 (bundled with Android Studio)
-- Android phone with USB debugging for GPS and accelerometer testing
+1. Clone this repository.
+2. Open the repository folder in Android Studio.
+3. Let Gradle sync.
+4. Run the app on a phone or emulator.
 
-## Open the project
+Use JDK 17 and Android SDK Platform 35.
 
-1. Clone or download this repository.
-2. In Android Studio choose **Open** and select the repository root.
-3. Allow Gradle sync to finish.
-4. Select a phone or emulator and press **Run**.
+## Build on Windows
 
-The project uses the Android Gradle Plugin and Gradle wrapper. Android Studio may offer to install the required SDK platform/build tools.
+In PowerShell, from the repository root:
 
-## Practical screens
+```powershell
+.\gradlew.bat assembleDebug
+```
 
-1. GUI components, fonts and colours
+APK output:
+
+`app\build\outputs\apk\debug\app-debug.apk`
+
+## Practicals
+
+1. GUI components, fonts and colors
 2. Layout managers and event listeners
 3. Activity lifecycle
 4. Explicit intents
@@ -28,31 +33,18 @@ The project uses the Android Gradle Plugin and Gradle wrapper. Android Studio ma
 6. Fragment lifecycle
 7. Implicit intents
 8. Broadcast receiver
-9. Service lifecycle
+9. Services
 10. Graphical primitives
 11. SQLite database
 12. Accelerometer sensor
 13. Multithreading
 14. GPS location
 
-## Build APK
+## Device requirements
 
-From the project root:
+- Practical 12 needs an accelerometer.
+- Practical 14 needs location permission and a GPS-capable device. Testing outdoors usually gives a faster fix.
+- Practical 7 opens apps installed on the device.
+- Practical 9 demonstrates a started Service and logs its lifecycle to Logcat.
 
-```bash
-./gradlew assembleDebug
-```
-
-On Windows:
-
-```powershell
-.\gradlew.bat assembleDebug
-```
-
-APK output: `app/build/outputs/apk/debug/app-debug.apk`.
-
-## Notes
-
-- GPS and accelerometer practicals require compatible device hardware and runtime permissions where applicable.
-- The service practical is a foreground-independent started service demonstration; Android background execution restrictions apply.
-- This is an educational lab project, not a production app.
+GitHub Actions builds the debug APK on pushes to `main`. A successful run uploads the APK as the `android-practical-lab-debug` artifact.
