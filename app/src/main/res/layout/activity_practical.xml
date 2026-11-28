@@ -1,0 +1,425 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/back_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Back"
+            android:textAllCaps="false" />
+
+        <TextView
+            android:id="@+id/practical_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp"
+            android:textColor="#172B4D"
+            android:textSize="21sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/output"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:text="Try the controls below."
+            android:textColor="#333333"
+            android:textSize="16sp" />
+
+        <LinearLayout
+            android:id="@+id/page_01"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <EditText
+                android:id="@+id/name_input"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Your name"
+                android:inputType="textPersonName" />
+            <CheckBox
+                android:id="@+id/completed_check"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Practical completed" />
+            <RadioGroup
+                android:id="@+id/language_group"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <RadioButton
+                    android:id="@+id/java_radio"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Java" />
+                <RadioButton
+                    android:id="@+id/xml_radio"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="XML" />
+            </RadioGroup>
+            <Button
+                android:id="@+id/show_values"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Show selected values"
+                android:textAllCaps="false" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:text="Sample text in blue, bold and 22sp."
+                android:textColor="#2457C5"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/page_02"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="This screen uses LinearLayout and GridLayout."
+                android:textSize="16sp" />
+            <Button
+                android:id="@+id/change_message"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Change message"
+                android:textAllCaps="false" />
+            <Button
+                android:id="@+id/show_time"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Show current time"
+                android:textAllCaps="false" />
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="2">
+                <Button
+                    android:id="@+id/grid_one"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Item 1"
+                    android:textAllCaps="false" />
+                <Button
+                    android:id="@+id/grid_two"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Item 2"
+                    android:textAllCaps="false" />
+                <Button
+                    android:id="@+id/grid_three"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Item 3"
+                    android:textAllCaps="false" />
+                <Button
+                    android:id="@+id/grid_four"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Item 4"
+                    android:textAllCaps="false" />
+            </GridLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/page_03"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Press Home and return to this app. Activity callbacks appear above and in Logcat under ActivityLifecycle."
+                android:textSize="16sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/page_04"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <EditText
+                android:id="@+id/message_input"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Type a message"
+                android:inputType="textCapSentences" />
+            <Button
+                android:id="@+id/send_message"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Send to another Activity"
+                android:textAllCaps="false" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/page_05"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <EditText
+                android:id="@+id/first_number"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="First number"
+                android:inputType="numberDecimal|numberSigned" />
+            <EditText
+                android:id="@+id/second_number"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Second number"
+                android:inputType="numberDecimal|numberSigned" />
+            <Button
+                android:id="@+id/add"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Add"
+                android:textAllCaps="false" />
+            <Button
+                android:id="@+id/subtract"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Subtract"
+                android:textAllCaps="false" />
+            <Button
+                android:id="@+id/multiply"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Multiply"
+                android:textAllCaps="false" />
+            <Button
+                android:id="@+id/divide"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Divide"
+                android:textAllCaps="false" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/page_06"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <Button
+                android:id="@+id/add_fragment"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Add Fragment"
+                android:textAllCaps="false" />
+            <Button
+                android:id="@+id/remove_fragment"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Remove Fragment"
+                android:textAllCaps="false" />
+            <FrameLayout
+                android:id="@+id/fragment_container"
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:background="#EEEEEE" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/page_07"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <Button
+                android:id="@+id/open_website"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Open website"
+                android:textAllCaps="false" />
+            <Button
+                android:id="@+id/open_dialer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Open phone dialer"
+                android:textAllCaps="false" />
+            <Button
+                android:id="@+id/share_message"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Share a message"
+                android:textAllCaps="false" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/page_08"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="The receiver is registered while this screen is open."
+                android:textSize="16sp" />
+            <Button
+                android:id="@+id/send_broadcast"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Send custom broadcast"
+                android:textAllCaps="false" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/page_09"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <Button
+                android:id="@+id/start_service"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Start Service"
+                android:textAllCaps="false" />
+            <Button
+                android:id="@+id/stop_service"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Stop Service"
+                android:textAllCaps="false" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Check Logcat and filter by DemoService."
+                android:textSize="15sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/page_10"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Canvas and Paint draw shapes in this custom View."
+                android:textSize="16sp" />
+            <com.college.androidpracticallab.DrawingView
+                android:layout_width="match_parent"
+                android:layout_height="300dp"
+                android:background="#FFFFFF" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/page_11"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <EditText
+                android:id="@+id/roll_input"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Roll number"
+                android:inputType="text" />
+            <EditText
+                android:id="@+id/student_name_input"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Student name"
+                android:inputType="textPersonName" />
+            <EditText
+                android:id="@+id/course_input"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Course"
+                android:inputType="textCapWords" />
+            <Button
+                android:id="@+id/save_student"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Save student"
+                android:textAllCaps="false" />
+            <Button
+                android:id="@+id/show_students"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Show students"
+                android:textAllCaps="false" />
+            <Button
+                android:id="@+id/delete_student"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Delete using roll number"
+                android:textAllCaps="false" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/page_12"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Move or tilt the phone. X, Y and Z readings appear above."
+                android:textSize="16sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/page_13"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="A worker thread calculates the sum from 1 to 500,000. The result is shown on the main thread."
+                android:textSize="16sp" />
+            <Button
+                android:id="@+id/run_thread"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Run background task"
+                android:textAllCaps="false" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/page_14"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Allow location permission and try outdoors for a faster GPS fix."
+                android:textSize="16sp" />
+            <Button
+                android:id="@+id/get_location"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Get GPS location"
+                android:textAllCaps="false" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

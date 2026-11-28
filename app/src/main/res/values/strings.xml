@@ -1,1 +1,19 @@
-<resources><string name="app_name">Android Practical Lab</string></resources>
+<resources>
+    <string name="app_name">Android Practical Lab</string>
+    <string-array name="practical_titles">
+        <item>GUI Components, Fonts and Colors</item>
+        <item>Layout Managers and Event Listeners</item>
+        <item>Activity Lifecycle</item>
+        <item>Explicit Intents</item>
+        <item>Calculator</item>
+        <item>Fragment Lifecycle</item>
+        <item>Implicit Intents</item>
+        <item>Broadcast Receiver</item>
+        <item>Services</item>
+        <item>Graphical Primitives</item>
+        <item>SQLite Database</item>
+        <item>Accelerometer Sensor</item>
+        <item>Multithreading</item>
+        <item>GPS Location</item>
+    </string-array>
+</resources>
