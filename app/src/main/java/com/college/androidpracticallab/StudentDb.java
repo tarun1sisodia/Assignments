@@ -33,6 +33,14 @@ public class StudentDb extends SQLiteOpenHelper {
         return getWritableDatabase().insert(TABLE_NAME, null, values) != -1;
     }
 
+    public boolean update(String roll, String name, String course) {
+        ContentValues values = new ContentValues();
+        values.put("name", name);
+        values.put("course", course);
+        return getWritableDatabase().update(
+                TABLE_NAME, values, "roll=?", new String[]{roll}) > 0;
+    }
+
     public boolean delete(String roll) {
         return getWritableDatabase().delete(
                 TABLE_NAME, "roll=?", new String[]{roll}) > 0;

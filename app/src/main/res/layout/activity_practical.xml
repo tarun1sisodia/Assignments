@@ -358,6 +358,12 @@
                 android:text="Save student"
                 android:textAllCaps="false" />
             <Button
+                android:id="@+id/update_student"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Update student"
+                android:textAllCaps="false" />
+            <Button
                 android:id="@+id/show_students"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"

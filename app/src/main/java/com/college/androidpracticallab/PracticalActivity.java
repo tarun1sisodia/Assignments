@@ -245,6 +245,17 @@ public class PracticalActivity extends Activity implements SensorEventListener {
             boolean saved = studentDb.insert(rollNumber, studentName, studentCourse);
             output.setText(saved ? "Student saved." : "That roll number already exists.");
         });
+        findViewById(R.id.update_student).setOnClickListener(view -> {
+            String rollNumber = roll.getText().toString().trim();
+            String studentName = name.getText().toString().trim();
+            String studentCourse = course.getText().toString().trim();
+            if (rollNumber.isEmpty() || studentName.isEmpty() || studentCourse.isEmpty()) {
+                output.setText("Fill in all three fields.");
+                return;
+            }
+            boolean updated = studentDb.update(rollNumber, studentName, studentCourse);
+            output.setText(updated ? "Student updated." : "Roll number not found.");
+        });
         findViewById(R.id.show_students).setOnClickListener(
                 view -> output.setText(studentDb.getAll()));
         findViewById(R.id.delete_student).setOnClickListener(view -> {
