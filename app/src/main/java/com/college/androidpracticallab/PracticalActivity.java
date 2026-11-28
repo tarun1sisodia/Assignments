@@ -217,9 +217,11 @@ public class PracticalActivity extends Activity implements SensorEventListener {
             getFragmentManager().beginTransaction()
                 .replace(frame.getId(), new DemoFragment()).commit();
         });
-        removeFragment.setOnClickListener(v ->
-            getFragmentManager().beginTransaction().remove(
-                getFragmentManager().findFragmentById(frame.getId())).commit());
+        removeFragment.setOnClickListener(v -> {
+            android.app.Fragment fragment = getFragmentManager().findFragmentById(frame.getId());
+            if (fragment != null) getFragmentManager().beginTransaction().remove(fragment).commit();
+            else output.setText("No Fragment is currently attached.");
+        });
     }
 
     private void implicitIntents() {
